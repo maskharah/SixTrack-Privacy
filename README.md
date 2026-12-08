@@ -1,7 +1,7 @@
 # SixTrack-Privacy
 Privacy Policy for Android audio app SixTrack by Lunar Audio
 
-Privacy Policy for SixTrack Effective Date: December 8, 2026 This Privacy Policy describes how SixTrack (“the App”, “we”, “us”, or “our”) handles information when you use our mobile application.
+Privacy Policy for SixTrack Effective Date: December 8, 2026 - This Privacy Policy describes how SixTrack (“the App”, “we”, “us”, or “our”) handles information when you use our mobile application.
 
 Overview
 SixTrack is a local multi-track audio recording and mixing application designed to work offline on your device. We do not collect, store, transmit, or sell your personal data or audio recordings on external servers.
