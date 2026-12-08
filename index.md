@@ -37,5 +37,6 @@ We may update this Privacy Policy from time to time to reflect app updates or le
 8. Contact Us
 
 If you have any questions about this Privacy Policy or SixTrack's data practices, please contact us at:
-• Developer: Lunar Aduio
+
+• Developer: Lunar Audio
 • Email: LunarAudioApps@gmail.com
